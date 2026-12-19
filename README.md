@@ -235,7 +235,6 @@ If you find this repository or paper helpful in your research, please consider c
 @article{xia2026cbrsac,
   title   = {CBR-SAC: Backpropagation-Free Dual-Path Test-Time Adaptation for Hard Real-Time Edge Bearing Fault Diagnosis},
   author  = {Xia, Tian and Zhou, Lanju and Quan, Lihong},
-  journal = {Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture},
   year    = {2026},
   note    = {Under Review}
 }
