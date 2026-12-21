@@ -5,12 +5,10 @@
 <p>
   <strong>Tian Xia</strong><sup>1,*</sup> &nbsp;&middot;&nbsp;
   <strong>Lanju Zhou</strong><sup>1</sup> &nbsp;&middot;&nbsp;
-  <strong>Lihong Quan</strong><sup>2</sup>
 </p>
 
 <p>
   <sup>1</sup>School of Intelligent Manufacturing, Tianjin Electronic Information College, Tianjin, China<br>
-  <sup>2</sup>Tianjin Bonus Robotics Technology Co., Ltd, Tianjin, China
 </p>
 
 <p>
@@ -234,7 +232,7 @@ If you find this repository or paper helpful in your research, please consider c
 ```bibtex
 @article{xia2026cbrsac,
   title   = {CBR-SAC: Backpropagation-Free Dual-Path Test-Time Adaptation for Hard Real-Time Edge Bearing Fault Diagnosis},
-  author  = {Xia, Tian and Zhou, Lanju and Quan, Lihong},
+  author  = {Xia, Tian and Zhou, Lanju},
   year    = {2026},
   note    = {Under Review}
 }
